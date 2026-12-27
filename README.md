@@ -77,7 +77,7 @@ An S3 static website hosting molecule that composes multiple atoms to deliver a 
 
 ```hcl
 module "static_site" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-s3-static-site-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-s3-static-site-aws.git?ref=v1.1.2"
 
   namespace   = "myorg"
   environment = "production"
@@ -100,7 +100,7 @@ module "static_site" {
 
 ```hcl
 module "static_site" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-s3-static-site-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-s3-static-site-aws.git?ref=v1.1.2"
 
   namespace   = "myorg"
   environment = "production"
@@ -188,15 +188,15 @@ No providers.
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_bucket"></a> [bucket](#module\_bucket) | git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-aws.git | ad2f7ac361eb89f873afe25769246898eb1e34ba |
-| <a name="module_bucket_policy"></a> [bucket\_policy](#module\_bucket\_policy) | git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-policy-aws.git | c534c331a0cfec621b79d40de92710a97290966d |
-| <a name="module_cors_configuration"></a> [cors\_configuration](#module\_cors\_configuration) | git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-cors-configuration-aws.git | 432576880a216f63c6791db2d0f79eae370ac373 |
-| <a name="module_encryption"></a> [encryption](#module\_encryption) | git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-encryption-aws.git | a3f83c3ef6208f44428345c7bcbd9a8a05bd401d |
-| <a name="module_lifecycle_configuration"></a> [lifecycle\_configuration](#module\_lifecycle\_configuration) | git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-lifecycle-configuration-aws.git | d9d3e7b730bba4e0b60192a1d20f515102e0d7c4 |
-| <a name="module_notification"></a> [notification](#module\_notification) | git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-notification-aws.git | 9eae1fa230a0e4d15c5c6a2065eb85d9e3473857 |
-| <a name="module_public_access_block"></a> [public\_access\_block](#module\_public\_access\_block) | git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-public-access-block-aws.git | 141d21b8e5af97d018183e11d5e590758aab5d90 |
+| <a name="module_bucket"></a> [bucket](#module\_bucket) | git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-aws.git | v1.0.4 |
+| <a name="module_bucket_policy"></a> [bucket\_policy](#module\_bucket\_policy) | git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-policy-aws.git | v1.1.0 |
+| <a name="module_cors_configuration"></a> [cors\_configuration](#module\_cors\_configuration) | git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-cors-configuration-aws.git | v1.1.0 |
+| <a name="module_encryption"></a> [encryption](#module\_encryption) | git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-encryption-aws.git | v1.1.0 |
+| <a name="module_lifecycle_configuration"></a> [lifecycle\_configuration](#module\_lifecycle\_configuration) | git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-lifecycle-configuration-aws.git | v1.1.1 |
+| <a name="module_notification"></a> [notification](#module\_notification) | git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-notification-aws.git | v1.1.0 |
+| <a name="module_public_access_block"></a> [public\_access\_block](#module\_public\_access\_block) | git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-public-access-block-aws.git | v1.1.0 |
 | <a name="module_this"></a> [this](#module\_this) | git::https://github.com/PlatformStackPulse/tf-label.git | v1.0.0 |
-| <a name="module_website_configuration"></a> [website\_configuration](#module\_website\_configuration) | git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-website-configuration-aws.git | f36e52f762c65d7159b385f5ed0b8b4b636647f2 |
+| <a name="module_website_configuration"></a> [website\_configuration](#module\_website\_configuration) | git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-website-configuration-aws.git | v1.1.0 |
 
 ### Resources
 
