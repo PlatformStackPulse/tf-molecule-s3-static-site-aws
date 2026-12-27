@@ -1,6 +1,26 @@
 # Changelog
 
 
+<a name="v1.1.2-fix-release-tag-references.14"></a>
+## [v1.1.2-fix-release-tag-references.14](https://github.com/PlatformStackPulse/Terraform-module-base-template/compare/v1.1.1...v1.1.2-fix-release-tag-references.14) (2026-12-27)
+
+### Bug Fixes
+
+- pin atoms to release tags ([a340535](https://github.com/PlatformStackPulse/Terraform-module-base-template/commit/a340535330c96c820e89e94955f444b9f7282891))
+
+
+<a name="v1.1.1"></a>
+## [v1.1.1](https://github.com/PlatformStackPulse/Terraform-module-base-template/compare/v1.1.1-fix-lifecycle-atom-bump-v1-1-1.11...v1.1.1) (2026-07-30)
+
+### Bug Fixes
+
+- bump lifecycle atom to v1.1.1 (fixes deprecated .id warning) ([#3](https://github.com/PlatformStackPulse/Terraform-module-base-template/issues/3)) ([ed3dbb2](https://github.com/PlatformStackPulse/Terraform-module-base-template/commit/ed3dbb2399a5f8cc77e7f862c1827175e06c4c3d))
+
+### Documentation
+
+- **changelog:** update CHANGELOG.md [skip ci] ([2f45b77](https://github.com/PlatformStackPulse/Terraform-module-base-template/commit/2f45b774b150ec720d69e26eb1b31d429d5ec617))
+
+
 <a name="v1.1.1-fix-lifecycle-atom-bump-v1-1-1.11"></a>
 ## [v1.1.1-fix-lifecycle-atom-bump-v1-1-1.11](https://github.com/PlatformStackPulse/Terraform-module-base-template/compare/v1.1.1-fix-readme-structure.7...v1.1.1-fix-lifecycle-atom-bump-v1-1-1.11) (2026-07-30)
 
