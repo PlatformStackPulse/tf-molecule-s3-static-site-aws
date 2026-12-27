@@ -4,7 +4,7 @@
 
 # --- Core: S3 Bucket ---
 module "bucket" {
-  source  = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-aws.git?ref=ad2f7ac361eb89f873afe25769246898eb1e34ba"
+  source  = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-aws.git?ref=v1.0.4"
   context = module.this.context
 
   force_destroy = var.force_destroy
@@ -12,7 +12,7 @@ module "bucket" {
 
 # --- Security: Public Access Block (always — CloudFront/policy grants access, not ACLs) ---
 module "public_access_block" {
-  source  = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-public-access-block-aws.git?ref=141d21b8e5af97d018183e11d5e590758aab5d90"
+  source  = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-public-access-block-aws.git?ref=v1.1.0"
   context = module.this.context
 
   bucket_id               = module.bucket.bucket_id
@@ -26,7 +26,7 @@ module "public_access_block" {
 
 # --- Security: Encryption (AES256 default for static assets) ---
 module "encryption" {
-  source  = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-encryption-aws.git?ref=a3f83c3ef6208f44428345c7bcbd9a8a05bd401d"
+  source  = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-encryption-aws.git?ref=v1.1.0"
   context = module.this.context
 
   bucket_id          = module.bucket.bucket_id
@@ -39,7 +39,7 @@ module "encryption" {
 
 # --- Website Configuration (always — defines index + error docs) ---
 module "website_configuration" {
-  source  = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-website-configuration-aws.git?ref=f36e52f762c65d7159b385f5ed0b8b4b636647f2"
+  source  = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-website-configuration-aws.git?ref=v1.1.0"
   context = module.this.context
 
   bucket_id      = module.bucket.bucket_id
@@ -51,7 +51,7 @@ module "website_configuration" {
 
 # --- CORS Configuration (always — web apps need cross-origin headers) ---
 module "cors_configuration" {
-  source  = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-cors-configuration-aws.git?ref=432576880a216f63c6791db2d0f79eae370ac373"
+  source  = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-cors-configuration-aws.git?ref=v1.1.0"
   context = module.this.context
 
   bucket_id  = module.bucket.bucket_id
@@ -62,7 +62,7 @@ module "cors_configuration" {
 
 # --- Bucket Policy (always — grant read access to CloudFront or public) ---
 module "bucket_policy" {
-  source  = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-policy-aws.git?ref=c534c331a0cfec621b79d40de92710a97290966d"
+  source  = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-policy-aws.git?ref=v1.1.0"
   context = module.this.context
 
   bucket_id = module.bucket.bucket_id
@@ -73,7 +73,7 @@ module "bucket_policy" {
 
 # --- Lifecycle Configuration (optional — cleanup old deploy artifacts) ---
 module "lifecycle_configuration" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-lifecycle-configuration-aws.git?ref=d9d3e7b730bba4e0b60192a1d20f515102e0d7c4" # v1.1.1
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-lifecycle-configuration-aws.git?ref=v1.1.1" # v1.1.1
   count  = var.enable_lifecycle ? 1 : 0
 
   context         = module.this.context
@@ -85,7 +85,7 @@ module "lifecycle_configuration" {
 
 # --- Notifications (optional — deploy triggers / cache invalidation) ---
 module "notification" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-notification-aws.git?ref=9eae1fa230a0e4d15c5c6a2065eb85d9e3473857"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-notification-aws.git?ref=v1.1.0"
   count  = var.enable_notifications ? 1 : 0
 
   context   = module.this.context
